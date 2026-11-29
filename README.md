@@ -1,5 +1,7 @@
 # Azure secure landing zone
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/azure-landing-zone/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/azure-landing-zone)
+
 <!-- at-a-glance -->
 > **An enterprise-scale Azure landing zone: secure-by-default foundations before the first workload lands.**  
 > **Result:** 5 IaC files; validate/build clean.  
